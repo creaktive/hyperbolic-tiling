@@ -278,11 +278,11 @@ export default function createGeometries( tiling ) {
     createGeometry( tiling[i] );
   }
 
-  bufferGeometryA.addAttribute( 'position', new THREE.Float32BufferAttribute( positionsA, 3 ) );
-  bufferGeometryA.addAttribute( 'uv', new THREE.Float32BufferAttribute( uvsA, 2 ) );
+  bufferGeometryA.setAttribute( 'position', new THREE.Float32BufferAttribute( positionsA, 3 ) );
+  bufferGeometryA.setAttribute( 'uv', new THREE.Float32BufferAttribute( uvsA, 2 ) );
 
-  bufferGeometryB.addAttribute( 'position', new THREE.Float32BufferAttribute( positionsB, 3 ) );
-  bufferGeometryB.addAttribute( 'uv', new THREE.Float32BufferAttribute( uvsB, 2 ) );
+  bufferGeometryB.setAttribute( 'position', new THREE.Float32BufferAttribute( positionsB, 3 ) );
+  bufferGeometryB.setAttribute( 'uv', new THREE.Float32BufferAttribute( uvsB, 2 ) );
 
   return [bufferGeometryA, bufferGeometryB];
 }
